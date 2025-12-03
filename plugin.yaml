@@ -1,0 +1,9 @@
+name: "vault"
+version: "0.3.0"
+usage: "helm vault [install|upgrade|template|...] [args]"
+description: |-
+  Transparent wrapper for Helm that injects secrets from HashiCorp Vault.
+command: "$HELM_PLUGIN_DIR/helm-vault.py"
+hooks:
+  install: "$HELM_PLUGIN_DIR/install-plugin.sh"
+  update: "$HELM_PLUGIN_DIR/install-plugin.sh"
